@@ -1,0 +1,1576 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Tabernas Chamberí II · Ruta más corta a pie</title>
+
+  <!-- Configuración App Móvil (iOS y Android) -->
+  <meta name="theme-color" content="#8c2d19" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Chamberí II" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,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" />
+  <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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" />
+  <link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogIlRhYmVybmFzIENoYW1iZXLDrSBJSSIsICJzaG9ydF9uYW1lIjogIkNoYW1iZXLDrSBJSSIsICJkZXNjcmlwdGlvbiI6ICJSdXRhIGEgcGllIG3DoXMgY29ydGEgcG9yIHR1cyB0YWJlcm5hcyBmYXZvcml0YXMgZGUgQ2hhbWJlcsOtLCBNYWRyaWQuIiwgInN0YXJ0X3VybCI6ICIuLyIsICJkaXNwbGF5IjogInN0YW5kYWxvbmUiLCAiYmFja2dyb3VuZF9jb2xvciI6ICIjZmFmNmYwIiwgInRoZW1lX2NvbG9yIjogIiM4YzJkMTkiLCAib3JpZW50YXRpb24iOiAicG9ydHJhaXQtcHJpbWFyeSIsICJpY29ucyI6IFt7InNyYyI6ICJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQU1BQUFBREFDQVlBQUFCUzNHd0hBQUFJRGtsRVFWUjRuTzNkUFhJVVZ4U0c0U09LSFRoU1RxSkFBUkY3b0lvVkVCRlJKQ1RXTWtSQ1FoRVJzUUpYZVE5RURoU1FPRmZFR3VUQXRLb1p1bnZ1enpuMzU1ejNpV3c4bXVtNS9YMzMzdTRaNFFzWnpPMzE1VVB2WTRDZG03djdpOTdIc05iMVlBZzdSUHFXb3ZrTEUzb2NhVjJHWmk5RzhKR2pWUkhNWDRUZ280WjFFY3llbk9CRGsxVVIxSitVNE1PU2RoR2VhRDRaNFljMTdZeXB0SW5nb3dlTjFhQjZCU0Q4NkVVamUxVUZJUHpvclRhRHhVdElpL0MvKy96bXRmVnJ3TjZudDErK1dyOUc2WGFvNkllc3drL2dZN0FxUkVrSnNuOUFPL3lFUGpidE11U1dJT3ZCbXVGUENYNkxwUlAyV3Avcm5CSWtQMUFyL0VlRFFlQmphSkdCMUJJa1BVZ2ovSHR2bXRESFpwbUxsQktjZllCVitBaysxcXd5Y3E0RTVnVTRmV01FSDBlMDgxSlZnSnJ3TSt1amxIWjJqa3F3KzBrdzRVY3ZXMW1wdVYxK2xPWGRacFFXZ0MwUE5HbmxhVzhWMkZ3QkNEOUdjWnFoMHBWZ0w5T3F2dyt3UnZpaHhUSkx2eFZBWS9Zbi9OQzJ6cFRtS3FDeUF2QjlIclNtbGJsZkNsQXkrN1B2UnlzYTF3T25HVmU5QmlEOHNLYWRzY2NDMU03K2hCK3QxRjRQckxOdWRoY0ltTUhqaHdPNUt3Q3pmNTczMzc1bi84ekhGMWNHUitKSFRRYVhEOGFlaXZETDdkcEt3cDc2UEpSQ3grMzE1Y1BOM2YzRnhmSXZPVC9NN1A4cnJjQ1hpRjZJMmxYZ3FmNGh4ZEV6K0tmSEVMMElwU2hBcGhGQ3YyVjlYSlFoWGZZV0tPcjJaOVRnSDRsU2hOSk0zdHpkWHp6bEF2allqTUZmc0QwNmRudDkrY0RuQUFkbUR2K2FsL2RoZ1d1QURSNER3MnF3TFdzRmlMRC85eGorTlkvdnIrYXJFV3lCVmp5R1kwdVU5NW1DTFpERURBUmJvditGWHdFaWhuOHQrdnNQWFlEb0ozOFJlUnpDRmlEeVNkOFNkVHhDRmlEcXlUNG40cmlFSzBERWs1d2oydmlFS2tDMGsxc3EwamlGS2dCd0trd0JJczFxR3FLTVY0Z0NSRG1aMmlLTW0vc0NSRGlKbHJ5UG4vc0NBRWRjZnhkbzVObHI2enM0b3g3disyL2YzWDVueU8wS01HcVlQcjY0MmczVDBYL3JiZFR4ck9WNkJlaGxiM1pmLy9tZi8vejcyMk0rUEgvMitQTjdzNjdYSVBiaWNnWG9GWkp6cy90aUsveW5mejdpS3VHeGZLd0FTbEpuOTczd2IwbFpKVkRIM1FyUUl4UmE0VjhlZC9UWWxGWENrcmZTdVN0QVR6bXplODN6YUwwT0tFQzFaUmF1RFdYdUZtbDUzS2gzaldiaHFnRGVsdWRSZVJwblZ3VUFjcmtwUU90WktlZDI1TEpkV1Yvazlqb1dMVjVXQVRjRm1JVlZDVkNHQWlnNUYrejF4ZTNXWTNOWENZcWtndy9DRkgxNC9pejVMczVSZ004OUQrSFg0MklGNkxFZjNYdk52WEN1Ly96Vnl4K2JqMW4vZWNyenBCeVBKUS9YQWF3QVNsNjkvQ0YvL2YySGlCelAwRXZJajBxUStqekw0MUNPQWloYVFyMFZ6TDNBV3o0UHpxTUFCclJDU3RqdHViZ0dBRXBOWHdBUEYySXptMzM4cHk4QVVJTUNJRFFLVUdHOS9MZStKYmwrdmRtM0lUMVJBSVJHQVJBYUJVQm9GQUNoVVFDRVJnRVFHZ1dvMU9OV0tMZEE5VkFBaEVZQkVOcjBCZUF2aHVwcjl2R2Z2Z0JBRFFxQTBDZ0FRcU1BQ2xyZUN1VVdxQzRYQlpqOVFteFdIc2JkUlFHQVVoUUFvVkVBaE9hbUFCNzJvelB4TXQ1dUNnQ1VjRlVBTDdQUzZEeU5zNnNDOU5UaXN3QStBOURIM3cxcWhMKzVlUTd1VmdCUHkvT0l2STJ2dXdJQU9WeHVnVDYrdU9ML21HTEEyK3d2d2dxQTROd1d3T05zMVpQWDhYUmJBQkcvSjYwMXorUG91Z0RBT2U0TDRIbjJhc0g3K0xrdmdJai9rMmdsd3JpRktJQklqSk9wS2NwNGhTa0FzQ1ZVQWFMTWFyVWlqVk9vQW9qRU9ya2xvbzFQdUFLSXhEdkpxU0tPUzhnQ2lNUTgyVWVpamtmWUFvakVQZW1uSW85RDZBS0l4RDc1SXJ6LzhBVVFpUnVDcU85N2pRTDhGQzBNMGQ3dkhncUEwQ2pBU3BSWk1jcjdURUVCVG5nUGgvZjNsNHNDSURRS3NNSHJMT24xZmRXZ0FEdThoY1hiKzlGQ0FSQWFCVGpnWmRiMDhqNHNVSUF6WmcvUDdNZHZqUUlnTkFxUVlOWlpkTmJqYm9rQ0pKb3RUTE1kYnk4VUFLRlJnQXl6ektxekhPY0lLRUNtMGNNMSt2R05oZ0lnTkFwUVlOUlpkdFRqR2hrRktEUmEyRVk3bmxsUUFJUkdBU3FNTXV1T2Nod3pvZ0NWZW9ldjkrdlBqZ0lnTkFxZ29OY3N6T3hmandJb2FSMUd3cStEQWlBMENxQ28xYXpNN0srSEFpaXpEaWZoMTBVQkVCb0ZNR0ExU3pQNzY2TUFSclREU3ZodFVBQ0VSZ0VNYWMzYXpQNTJLSUN4MnZBU2Zsc1VBS0ZSZ0FaS1ozRm1mM3RaQmZqMDlzdlg1Wi9mZlg3eld2OXcvTW9OTStGUHQ4N2lPcU1wV0FFUUdnVm9LSFZXWi9adjU4bk4zZjFGNzRPSTVGeTRDWDg3TjNmM0Y5a3JBTmNCR0VuTi9sK0VMVkFYZTdNOHMzOTdGS0NUMDdBVC9qNktDc0EyQ0NPbzNmNkkvQ3dBRjhKOUxMTStzMzk3UythTHQwQ3NBam9JZnhtTjJWK0Vhd0FFOTFpQWttMFFxd0I2cUozOTExbFhYUUVvQWF4cForeVhBdFN1QWlLVUFIWk9zMVU3KzRzb3JRQTFGeUZBQ2EzTS9WYUEwbHVpWEEvQWtzWmRuNjFzbTkwRm9nVFFZcG1selFKb3JBSWlsQUQxTlBiOUl2dVozZzM2N2ZYbFE4a0xpV3dIbitzRTVORE8wRjRCZHJkQU5WK1AyRHBRVmdPa2FoVitrWU1WWUZHekVvam9MV0dJUVRzdjV5Wnk4d0tJc0NYQ2VWWVpxUzZBaUYwSlJDaENkSmE1U05uR0orL3pOVW9nY253dFFCbGlhSkdCMUd2WXJBdGRyUktJcEYwVVV3Z2ZXcC9ybkJzNDJYZDZORXNnd3QyaDZMUW51ZHk3bDBXM09yVkxzS0FNTVZpdDdDVzM3b3Z2OVZ1VllJMUMrTkJpSzF2NnVWWFY3d0szS0FGd1RzMkh0bFZmaHVPWDZkRmJiUWFydncxS0NkQ0xSdlpVdzh1V0NDMW9UcnFxdncvQWFnQnIyaGt6Q3l5ckFUUlpUYTdtTXpaRlFBM3JYVVd6TFF0RlFJNVcyK25tZTNhS2dDT3RyeU83WHJSU0JvajB2WGt5M0YwYlN1SGJhSGNLL3dPeExJenJxeElsN0FBQUFBQkpSVTVFcmtKZ2dnPT0iLCAic2l6ZXMiOiAiMTkyeDE5MiIsICJ0eXBlIjogImltYWdlL3BuZyIsICJwdXJwb3NlIjogImFueSBtYXNrYWJsZSJ9LCB7InNyYyI6ICJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQWdBQUFBSUFDQVlBQUFEMGVOVDZBQUFZYTBsRVFWUjRuTzNkUFk0c3g1VUcwQ0RCSFFnWWdMNGNHalJrY1E4Q3RBSlpzZ1E1ZE1RTmpFODVkQVJac3JRQ0FiTUhXakpvMEJFd0ppMnRnV084S2I1Ni9lb25NeXNpNDk2NDV3QURERVN5dXlveU03NHZJaXVyUDJtRTlPMlhuLzg4K3pVQTlQRE5Eejk5TXZzMThERUhaUklCRC9DT2dqQ0hRVCtCc0FmWVJ5a1l6d0FQSVBBQitsSUkrak9nSFFoOGdITXBCSzh6Z0FjSmZZQVlsSUZqRE5vT1FoOGdObVZnT3dQMWhOQUh5RWtaZU16ZzNDSDRBZGFnQ054bVVLNElmWUMxS1FQdkdZZ20rQUdxVVFTS0Z3REJEMUJiNVNKUThvMExmZ0N1VlN3Q3BkNnc0QWZna1VwRm9NUWJGZndBN0ZHaENIdzYrd1dNSnZ3QjJLdENkaXpiY0NvY1BBREdXM1UzWUxrM0pmZ0JHR0cxSXJEVUxRRGhEOEFvcTJYTUVtMW10WU1DUUd3cjdBYWszd0VRL2dDY2JZWHNTVjBBVmpnQUFPU1VQWU5TYm1Ga0gzUUExcEx4bGtDNkhRRGhEMEEwR2JNcFZRSElPTUFBMUpBdG8xSnNXV1FiVkFCcXkzQkxJUHdPZ1BBSElKc00yUlc2QUdRWVFBQzRKWHFHaFMwQTBRY09BSjZKbkdVaEMwRGtBUU9BUGFKbVdyZ1BLVVFkcUdqKzlMYy8vSDcyYXdCb3JiVy8vdkh2LzVqOUdqS0k5c0hBVUM5RytIOUl5QVBaS1FjZmlsUUN3cndRNFMvd2dmVXBCSEZLUUlnWFVUWDhCVDVRWGRWQ0VLRUVUSDhCMWNKZjZBUGNWcTBNekM0QlUzOTVsZkFYK2dEN1ZDa0RNMHZBdEYrOGV2Z0xmWUErVmk4RHMwckFsRis2Y3ZnTGZvQXhWaTRDTTByQTZiOXcxZkEvTy9oWHZoQ0FYTXgvZlp4ZEFrNzlaYXVGL3hrbi9hb25PckErYytSK1o1YUEwMzZSOEg5dXRSTVo0QzF6NTNObmxZQlRmc2xLNGQvNzVGM3R4QVhZeW54NjN4a2xRQUhZcU9lSnV0SkpDdENET2ZaRFN4U0E3T0hmNjZSYzRZUUVPSU41OTUzUkpXRG9EeGYrK1U5QWdGbk13V05Md0xBZm5EbjhYejNwc3A5d0FORlVucGRIbFFBRjRJMVhUckxNSnhoQUJoWG42RlFGb0ZyNFp6MnBBTEtxTmwrUEtBSGRmMkRHOEs5MklnR3NvdEw4M2JzRWZOcnpod2wvQU01MGRDN08rSGRiZW1kczF6YVJyUUFjT1FFRVAwQk1GZWIwbnJzQTNYNVFwdkN2Y0pJQVZMWDZITityQkhTNUJTRDhBWWppeUp5ZDZaWkFyOHp0K2htQTZJUS9RQTJybDRBZVh0NUd5TEw2MzN0Z0JUL0FHbGFkLzErOUZWQmlCMkRWZ3cvQWMzdm45Q283QVM4VmdBeXJmK0VQd0lvbDROVU1Qcng5c0ZyNEMzNkFHbGJMaHFPM0FwYTlCYkRhQVFhZ2p6MXpmb2FkZ0tNT0ZZRG9xMy9oRDhBaks1V0FvNW04M0E2QThBZGdpNVZLd0JHN0MwRGsxYi93QjJDUFZVckFrV3hlYmdkZ0MrRVB3RVhWVE5oVkFGWlkvVmM5MEFEY3R6VWJWdG9GV0dJSFFQZ0Q4S29WU3NBZW13dEExTlcvOEFlZ2wrd2xZRTlXTDdFRDhJendCMkNyS3BteHFRQmtYLzBEUUc5Uk0yaHJacWZkQWJEMUQ4QW8yVzhGYkpHeUFBaC9BRVpidlFROExRQlJ0LytmRWY0QXZDcHJsbXpKN25RN0FGbWJGZ0RyeXBoTkR3dEF0Tlcvclg4QXpwYjFWc0N6REUrM0EvQ004QWVndHhXekpVMEIyTktzVmp4QUFNU3dKV09pN1FJOGNyY0FSTnYrQndEMmVaVGxLWFlBclA0QmlHQ2xYWUFVQlFBQTZPdG1BWWkwL1cvMUQwQWsyWFlCN21WNjZCMEE0UTlBUk5sS3dDMmhDd0FBTU1abmIvK0hTTnYvejFqOXc4ZSsvdjdIWVQvN3U2KytHUGF6SVp1Ly92SHYvNGkreXIvNDlzdlBmLzdtaDU4K3VmN2ZQaW9BVVdRWlZEamJ5SUIvOVhjckNQQ2hQLzN0RDcrUHVsZ05Xd0NlaVRxZzBNdk1vRC9xM210V0RGaFZwbDJBdDBJV2dLeURDYS9JR1BoYnZYMXZDZ0dWUk4wRitLQUFaTG4vSDNFZ1lhK1ZBLzhaaFlDVlpOa0ZlUHM1Z0hBN0FCa0dFWTZvSFBqUEtBU3NMdUl1UUxnQ0FDc1Irc2RjajVzeUFHT2tLd0RSR2hTOEpmVDdVZ2JJSU10dGdHdS9mQkZRaFB2LzJRWVBybjM5L1kvQ2Z6QmpUR1lSTXU0NjYxUHRBRmo5RTQwd21zT3VBQkZsMndWSVZRQWdDc0VmeCtWWUtBS3dUNWdDa0trMVVaUFFqODJ1QUJsRWVob2d6UjhEaWpKZzFPTytjejZPR2JOa3lxclBXb3Z4QVVDSVJvRGs1L1lBZk96eWhVQWhkZ0JzL3hPSjFlTjZIRk1paVpKNUlRckFNNW0yVk1oTFNLelBNZVlNV1RJclJRR0EwWVJDTFk0M0JIb0tBR1lRQkhYNWZBRFZmZExhM0E4QlByc1hrbVVyaFZ3RVAyOHBBdlFXT2QvQ2ZBZ1F6aVQ4dWNWNVFUVnVBVkNHQ1o1bjNCYWdrczk4QndDckUvenNwUWl3dW0rLy9Qem5xYmNBb2p3THlicUVQNjl3L2pEUzdBd00vUmtBSHdEa0ZTWnZlbkFlY1ZUMERQTVpBSlpqd3FZM3R3UllVZWdkQU5oTCtET1M4NHVWS0FBc3crVE1HWnhuck1JdEFOSXpJWE0ydHdSWWdSMEFVaFArek9UOEk3TnBCU0R5VnlTU2c4bVhDSnlIUFBJc3kyWStDbWdIZ0pSTXVrVGlmQ1FqbndFZ0ZSTXRVZmxjQU5uWUFTQU40VThHemxPeVVBQkl3YVJLSnM1WE1sQUFDTTlrU2tiT1c2SlRBQWpOSkVwbXpsOGlVd0FJeStUSkNwekhSS1VBRUpKSms1VTRuNGxJQVNBY2t5VXJjbDRUalFKQUtDWkpWdWI4SmhJRmdEQk1qbFRnUENjS0JZQVFUSXBVNG53bkFnV0E2VXlHVk9TOFp6WUZnS2xNZ2xUbS9HY21CWUJwVEg3Z09tQWVCUUFBQ2xJQW1NS3FCOTV6UFRDREFzRHBUSGJ3TWRjRloxTUFPSlZKRHU1emZYQW1CWURUbU56Z09kY0paMUVBQUtBZ0JZQlRXTlhBZHE0WHpxQUFNSnpKRFBaejNUQ2FBc0JRSmpFNHp2WERTQW9BQUJTa0FEQ00xUXU4em5YRUtBb0FRNWkwb0IvWEV5TW9BSFJuc29MK1hGZjA5dG5zRndDYzU3dXZ2bmo2N3dnYXFFRUJvQ3ZoRWMrVzBMLzM3enVlc1h6OS9ZKzdqeWZjb3dEQW9ub0V4ZVZuS0FLd0hwOEJvQnNoRWNOM1gzM1JmWlU0NG1keWpPdU1YaFFBdWpBcHhUQTZwSldBR0Z4djlPQVdBQ3hpYXpqLytWLy92dnZQL3ZLYlgyLzZQUUlJOGxNQWVKa3dtTzlaK0Q4Sy9Ydi8zcU15b0FUTTV3T0J2RW9CZ0FCZWVUenYwWCs3TmZnZi9iZjNpc0NqRXVCeFE0aFBBZUFsSnZIamVqeWVOeXI4My82Y0xTWEE0NGJuc3d2QUt4UUFEak5wSDlQejhieGJlZ1gvclo5NXF3aDQzSEF1SllDakZBQTRpVW42T1VVQXp1TXhRQTR4UWU5elZ2aVBXUDJmK2ZNdmxLVjlYSThjWVFjQUJqdnI4Ynl6d25rcmp4dENiQW9BdTVtVXR6djc4YnpSbnYxdWp4dk80N01BN0tVQXdDQm5mbER2ak5YL282Q2U5YmdoY0p6UEFMQ0xpWGlic3orbFA5cW84Ti82YzZ4c3QzRjlzb2NkQU9qc1hsajFDTW9aMi8vM2Z1ZU14dzBGSFBSakI0RE5UTDR4WmR4UllCelhLVnNwQU5EUnlOWC9ER2V1L3JmOGZMY0NvQjhGQUFiTEd2NzNuUFYrVmhzM2lFWUJZQlBiaXMrdHRqcWQrYmpoSTZ1Tjh3aXVWN1pRQUdDZzFWYXhaNytmMWNZUElsRUFlTXBxQXZKeDNmS01BZ0FkckxZdEhYWDcvMksxOFlZWkZBQVk1S3p0NjdQQ2V0WjJ2TnNBTUlZQ3dFTzJFV01SaHV6aCt1VVJCUUFBQ2xJQXVNdnFJWS9vOSt5WngzWE1QUW9BSk9NMkFOQ0RQd1lFQjBUOEZQcGZmdlByVXVYZzdUR3cwb1Y5N0FCd2s4azB0bnRCNzFZQXQ3aWV1VVVCZ0VGV0MrTlo3MmUxY1lRb0ZBQkk2dEV1d0t1aFdlbFdBbFNsQVBBUjI0WFBSUm1qUjBGZGFlVWM1WGhFWm94NFN3R0FnYzRJNFdjbG9PZHJPTHRVVkNveGNEWlBBY0FDL3Z5dmZ6OE15K3QvWnRjQWFFMEJnT0dpUFo3M2FzaWY5WDZVRVJqTExRQSs0RDdoR0tQRGJMV3RlZUUvaHV1YmF3b0FBQlRrRmdDYzVMS3E3Ymw5L21pbGZGbnR2Zkt0aFk5K3h0bnZCK2pMRGdBY2RIUTd0VmZJYlFuL3kvOS8rYjh0YnYzN2ovN2JNOTdQSTdhMTRSZzdBUHpDUkhxZVYxYlB6NEx5ZDcvOVQvdmYvLzZ2Ty8vcytjOS85Ti8rODM5KzlmQTFqWGcvOVBYMTl6K0cvRnNXbkU4QmdJbDZQNTczdTkvKzUrWFg5T3puM3lzQnJYbmNFREpSQUdDd1o2RjU4V29vamc3LzY5OXoxdnZaOG51QVkzd0dBRTV3eHNyOFRLdTlINmpJRGdDdE5mZi96M0FKdFo2cjJwbEJ1ZHI3cWNUbkFHaE5BWURoL3ZrL3Yvb2cySG9FWjZTZ0hQVitiUC9EV0FvQXZPQ1ZsZFIxNkcwSnUwaWhmOHVNOTJQbkNvNVRBQ0NBNk9HKzEycnZCMWJrUTRBQVVKQUNBQUFGS1FDNGp3b0Z1ZTVSQUFDZ0lBVUFBQXBTQU9CRlc3WlNQZE8rejVieHNvVU5yMUVBQUtBZ0JRQUFDbElBQUtBZ0JRQUFDbElBaXZOQktxakw5VitiQWdBQUJTa0FjQktQQW01am5PQWNDZ0IwWUN2MVhNWWJYcWNBQUVCQkNnQUFGS1FBQUVCQkNnQUFGS1FBQUVCQkNnQ2N5Q051anhrZk9JOENBSjE0Tk8wY3hobjZVQUFBb0NBRkFBQUtVZ0FBb0NBRkFBQUtVZ0FBb0NBRkFFN21VYmZiakF1Y1N3R0FqanlpTnBieGhYNFVBQUFvU0FFQWdJSVVBQUFvU0FFQWdJSVVBQUFvU0FFbzdydXZ2cGo5RWtyeXlOdUhqTWNjcnYvYUZBRG96S05xWXhoWDZFc0JBSUNDRkFBQUtFZ0JBSUNDRkFBQUtFZ0JBSUNDRkFDWXhLTnY3eGdIbUVNQndMUEFBM2hrclMvajJaL3JIZ1VBQUFwU0FBQ2dJQVVBQUFwU0FBQ2dJQVVBQUFwU0FHaXQrVVR3TE5VZmdhdisvbWR4dmRPYUFnRERlSFN0RCtNSVl5Z0FBRkNRQWdBQUJTa0EvTUo5UVZpZjY1d0xCUUFBQ2xJQUFLQWdCUUFBQ2xJQStJRDdnMzF0ZVlTdDZyUHdXOTYzUndEN2NuMXpUUUVBZ0lJVUFBQW9TQUVBZ0lJVUFEN2lQaUdzeDNYTld3b0FBQlNrQUFCQVFRb0FOOWt1UEZlMVJ3R3J2ZC9aWE0vY29nREFZSjVsUDhhNHdWZ0tBQUFVcEFCd2wyMUR5TTkxekQwS0FBQVVwQUR3a05VRDVPWDY1UkVGQUFBS1VnQWdpQ3FQeGxWNW54Q2RBc0JUdGhGZjU1RzJmWXpYNjF5M1BLTUFBRUJCbjgxK0FlVHczVmRmV0pXZHdQWTRQVmo5czRVZEFBQW9TQUVBZ0lJVUFEYXpyUWp4dVU3WlNnRUFnSUlVQUhheHVqak9oeWkzTVU3SHVUN1pRd0VBZ0lJVUFIYXp5b0I0WEpmc3BRQUFRRUcrQ0loRGZESFFNY2FNRWF6K09jSU9BQUFVcEFCd21GVUh6T2M2NUNnRmdKZVlmR0FlMXgrdlVBQUFvQ0FGZ0pkWmhjRDVYSGU4U2dFQWdJSVVBTHF3R29IenVON29RUUdnRzVNU2pPYzZveGNGQUFBS1VnRG95dW9FeG5GOTBaTUNBQUFGS1FCMFo1VUMvYm11NkUwQllBaVRGZlRqZW1JRUJZQmhURnJ3T3RjUm95Z0FBRkNRQXNCUVZpOXduT3VIa1JRQWhqT0p3WDZ1RzBaVEFEaUZ5UXkyYzcxd0JnVUFBQXBTQURpTlZRMDg1enJoTEFvQXB6SzV3WDJ1RDg2a0FIQTZreHg4ekhYQjJSUUFwakRad1h1dUIyWlFBQUNnSUFXQWFheDZ3SFhBUEFvQVU1bjhxTXo1ejB3S0FOT1pCS25JZWM5c0NnQWhtQXlweFBsT0JBb0FZWmdVcWNCNVRoUUtBS0dZSEZtWjg1dElGQURDTVVteUl1YzEwU2dBaEdTeVpDWE9aeUpTQUFqTHBNa0tuTWRFcFFBUW1zbVR6SnkvUktZQUVKNUpsSXljdDBTbkFKQ0N5WlJNbks5a29BQ1Foa21WREp5blpQSFo3QmNBZTF3bTE2Ky8vM0h5SzRFUENYNnlzUU5BU2laYkluRStrcEVDQUFBRktRQ2taZFZGQk01RHNsSUFTTTNreTB6T1B6SlRBQUNnSUFXQTlLekNtTUY1UjNZS0FFc3dHWE1tNXhzclVBQUFvQ0FGZ0dWWWxYRUc1eG1yVUFCWWlzbVprWnhmckVRQkFJQ0NGQUNXWTVYR0NNNHJWcU1Bc0NTVE5UMDVuMWlSQWdBQUJTa0FMTXVxalI2Y1I2eEtBV0JwSm05ZTRmeGhaUW9BQUJTa0FMQThxemlPY042d09nV0FFa3ptN09GOG9RSUZBQUFLVWdBb3c2cU9MWnduVktFQVVJckpuVWVjSDFTaUFBQkFRUW9BNVZqbGNZdnpnbW9VQUVveTJYUE4rVUJGQ2dBQUZLUUFVSlpWSDYwNUQ2aExBYUEwazM5dGpqK1ZLUUFBVUpBQ1FIbFdnVFU1N2xTbkFFQVRCdFU0M3FBQUFFQkpDZ0Q4UDZ2Q0doeG5lRWNCZ0N2Q1lXMk9MN3luQUFCQVFRb0F2R0dWdUNiSEZUNmtBTUFOd21JdGppZDhUQUVBZ0lJVUFMakRxbkVOamlQY3BnREFBOElqTjhjUDdsTUFBS0FnQlFDZXNJck15WEdEeHhRQTJFQ1k1T0o0d1hNS0FBQVVwQURBUmxhVk9UaE9zSTBDQURzSWw5Z2NIOWhPQVFDQWdoUUEyTWtxTXliSEJmWlJBT0FBWVJPTDR3SDdLUUFBVUpBQ0FBZFpkY2JnT01BeENnQzhRUGpNWmZ6aE9BVUFBQXBTQU9CRlZxRnpHSGQ0alFJQUhRaWpjeGx2ZUowQ0FBQUZLUURRaVZYcE9Zd3o5S0VBUUVmQ2FTempDLzBvQUFCUWtBSUFuVm1sam1GY29TOEZBQVlRVm4wWlQraFBBUUNBZ2hRQUdNU3F0US9qQ0dNb0FEQ1E4SHFOOFlOeEZBQUFLRWdCZ01Hc1lvOHhiakNXQWdBbkVHYjdHQzhZVHdFQWdJSVVBRGlKVmUwMnhnbk9vUURBaVlUYlk4WUh6cU1BQUVCQkNnQ2N6Q3IzTnVNQzUxSUFZQUpoOXlIakFlZFRBQUNnSUFVQUpySHFmY2M0d0J3S0FFeFVQZnlxdjMrWVNRRUFnSUlVQUppczZpcTQ2dnVHS0JRQUNLQmFHRlo3dnhDUkFnQUFCU2tBRUVTVlZYR1Y5d25SS1FBUXlPcmh1UHI3ZzB3VUFBQW9TQUdBWUZaZEphLzZ2aUFyQlFBQ1dpMHNWM3Mvc0FJRkFBQUtVZ0FncUZWV3phdThEMWlOQWdDQlpRL1A3SzhmVnFZQUFFQkJDZ0FFbDNVVm5mVjFReFVLQUNTUUxVeXp2VjZvU0FFQWdJSVVBRWdpeTZvNnkrdUU2aFFBU0NSNnVFWi9mY0I3MHdyQVgvLzQ5Mzg4K3VkLyt0c2Zmbi9XYXdHQUVaNWwyYk1zSE1rT0FDUVRkWlVkOVhVQnR5a0FrRkMwc0kzMmVvRG5GQUFBS0VnQmdLU2lyTHFqdkE1Z0h3VUFFcHNkdnJOL1AzQmM2QUxnU1FBQXNvcWVZVk1Md016SEgyQVZzMWJoVnYvd210a1orT2szUC96MHljd1hBTHp1N0RBVy9wRGJOei84OUVub1d3QUF3QmdLQUN6aXJGVzUxVCtzWVhvQjhKWEEwTS9vY0JiK3NFM2tyd0MrbUY0QUFJRHpLUUN3bUZHcmRLdC9XRXVLQXVBMkFPelRPNnlGUDJ5WEpiTkNGSUFJOTBJQTRBeFJNdS9UMXQ0OUR6ajdoUUI5OVZxMVcvM0RXaTZaSDJJSFlJc3NXeW9ReWF2aExmeGhuMHhaRmFZQVJOa1NBWUJSSW1WZG1BSUFqSEYwRlcvMUQydExWUUF5YmExQUpIdkRYUGpEZnRreTZwY0NFT0dEZ0pHMlJnQ2dwd2daZDUzMXFYWUFXc3ZYc0NDS3JhdDZxMy9ZTDJNMnBTc0F3SEhQd2wzNFF4M2hDa0NFTFJJQTZDbGl0bjFRQUNKOERtQ0xqRnN0RU1XOVZiN1ZQeHlUSlpQZVpueTRIWURXWWpZbFdNbmJzQmYrTUU3VVRBdFpBTGJJMHJnQVdGZm1MQXBiQUtJMkpsakZaZFZ2OVEvalJNNnlqd3BBbHM4QnRKYTdlVUVFd2grT3k1UkJ0N0k5N0E0QUFEQk82QUt3WmVza1V3TURZQTFic2lmeTluOXJkd3BBcE5zQVNnQUFrV1FMLzN1Wkhub0hBQUFZSTBVQnNBc0FRQVRaVnYrUDNDMEFrVzREQUFEN1BjcnlGRHNBcmRrRkFHQ3VsVmIvclNVcUFGc3BBUUQwdG1LMlBDd0EwVzREYkcxV0t4NG9BT2JZbWluUlZ2L1BNanpkRGtDMEFRYUFqTm4wdEFCRTJ3WFl5aTRBQUsvS21pVmJzanZkRGtCcmJnVUFNRjdXcmYrdFVoYUExcFFBQU1aWlBmeGIyMWdBb3Q0R3lEendBT1FXTllPMlpuYmFIWUE5N0FJQXNGV1Z6TmhjQUxMdkFsUTVvQUFjbDMzcmYwOVdMN0VEb0FRQThLcnM0Yi9YcmdJUWRSZWdOU1VBZ09OV0NQKzlHYjNFRHNCZVNnQUFGMVV6WVhjQldHRVhvTFc2Qnh5QTkvWmt3VXFyLzlZVzNBRlFBZ0RZWXBYd1ArcFFBWWk4QzlDYUVnREFZeXVGLzlGTVhtNEg0RUlKQU9DV2xjTC9GUyt0NUwvOTh2T2ZlNzJRVWZhRys4b0hHNkN5RmZQZ2xSMzVsM1lBb3Q4S2FHMy9BYlFiQUxBZTRmK3haVzhCWEZNQ0FPcGFNZng3NkxLQ3ozQXJvTFZqd1Y3bFJBQll6Y3B6Zm84ZCtCSTdBQmRIRHF6ZEFJQjhWZzcvWHJvVWdBeWZCYmhRQWdEV3RucjQ5OHJjcnNHZDVWYkF4ZW9uQ1VBbEZlYjBuZ3Z1MGdXZ3RlT3IrMnduRGNDcUtzM2pQUXRBMTg4QVpMb1ZjSEgwQkhCYkFHQSs0WC9ja01ET3VCUFFXcTBUQ1NDemF2UDFpQVgyc0JWN3RSTFFXdDRUQ3lDTGluUDBxTjExQmVDR1Y3ZjNzNTVrQUZGVm5wZlRGWURXY3BlQTF2cmM1ODk4MGdITVpBNGUrOW02NFIvYVV3TGV5WDRTQXB6RnZQdk82QS9Xbi9LcC9ld2xvTFcrbi9yUGZsSUM5R2FPL2RBWlQ5VXBBRHYxZnZ4dmhSTVY0QWp6NlgzTEZJRFcxaW9CclkzNUhvQ1ZUbDZBVzh5ZHo1MzFuVHFuZm5HUEVyRGZhaWMyVUljNWNyOHp2MUR2OUcvdVc2MEVYSno5ellDcm5mUkFYdWEvUHM3K050MHBYOTI3YWdsb3pWY0VBNHl5YXZDM051ZXI5S2Q5ZC8vS0phQTFSUUNnbDVXRHY3VjVmMGRuNmgvdldiMEVYQ2dEQVB1c0h2b1hNLytJM3ZTLzNsZWxCRndvQXdDM1ZRbjlpOWwvUVhkNkFXaXRYZ200VUFhQTZxcUYvc1hzOEc4dFNBRm9yVzRKdUtZUUFLdXJHdmpYSW9SL2E0RUtRR3RLd0ZzS0FaQ2R3UDlRbFBCdkxWZ0JhRTBKMkVvNUFLSVE4dHRFQ3YvV0FoYUExcFFBQU5ZU0xmeGJhKzNUMlMvZ2xvZ0RCUUJIUk0yMGtBV2d0YmdEQmdCYlJjNnlzQVdndGRnREJ3Q1BSTSt3MEFXZ3RmZ0RDQUJ2WmNpdThDL3dtZzhIQWhCWmh1Qy9DTDhEY0MzVHdBSlFTN2FNU2xVQVdzczN3QUNzTDJNMnBYdkIxOXdTQUdDbWpNRi9rVzRINEZybWdRY2d0K3dabExvQXRKYi9BQUNRendyWmsvNE5YSE5MQUlDUlZnaitpL1E3QU5kV09qQUF4TEpheGl6MVpxN1pEUUNnaDlXQy8yTEpOM1ZORVFEZ2lGV0QvMktwV3dDM3JINEFBZWl2UW5Zcy93YXYyUTBBNEpFS3dYOVI1bzFlVXdRQXVGWXArQy9LdmVGcmlnQkFiUldELzZMc0c3K21DQURVVWpuNEw4b1B3RFZGQUdCdGd2ODlBM0dITWdDd0JxRi9tMEY1UWhFQXlFbndQMlp3ZGxBR0FHSVQrdHNacUlPVUFZQVloUDR4QnEwRFpRRGdYRUwvZFFad0FJVUFvQytCMzU4QlBZRkNBTENQd0IvUEFFK2lGQUM4SSt6bk1PaEJLUWpBS2dSOFRQOEhVVlo3OC9MRUNkY0FBQUFBU1VWT1JLNUNZSUk9IiwgInNpemVzIjogIjUxMng1MTIiLCAidHlwZSI6ICJpbWFnZS9wbmciLCAicHVycG9zZSI6ICJhbnkgbWFza2FibGUifV19" />
+
+  <!-- CSS de Leaflet con respaldo automático -->
+  <link id="leaflet-css" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"
+        onerror="this.onerror=null;this.href='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css';" />
+
+  <style>
+    :root {
+      --primary: #8c2d19;
+      --primary-dark: #6b2010;
+      --accent: #d97706;
+      --bg: #faf6f0;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e7dfd5;
+      --green-bg: #dcfce7;
+      --green-text: #166534;
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      width: 100%;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      overflow: hidden;
+    }
+
+    .app-shell {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      height: 100dvh;
+      width: 100%;
+    }
+
+    /* Header */
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: calc(10px + var(--safe-top)) 16px 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+      z-index: 1000;
+      flex-shrink: 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.16);
+      display: grid;
+      place-items: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 1.02rem;
+      font-weight: 700;
+      line-height: 1.15;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand p {
+      margin: 2px 0 0 0;
+      font-size: 0.74rem;
+      opacity: 0.9;
+    }
+
+    .header-summary {
+      display: flex;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .pill {
+      background: rgba(255, 255, 255, 0.18);
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    /* Main layout */
+    .main-area {
+      flex: 1;
+      display: flex;
+      min-height: 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .sidebar {
+      width: 410px;
+      max-width: 100%;
+      background: var(--bg);
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+      z-index: 500;
+      flex-shrink: 0;
+    }
+
+    .map-container {
+      flex: 1;
+      position: relative;
+      min-width: 0;
+      min-height: 220px;
+      background: #e9e4dc;
+    }
+
+    #map {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+    }
+
+    .map-status {
+      position: absolute;
+      inset: 0;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 20px;
+      text-align: center;
+      background: #f3efe8;
+      color: var(--text);
+      z-index: 600;
+    }
+
+    .map-status.show {
+      display: flex;
+    }
+
+    /* Tabs inside sidebar */
+    .sidebar-tabs {
+      display: flex;
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      padding: 6px;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .tab-btn {
+      flex: 1;
+      border: none;
+      background: transparent;
+      padding: 8px 10px;
+      border-radius: 10px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--muted);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .panel {
+      flex: 1;
+      overflow-y: auto;
+      padding: 12px 14px calc(24px + var(--safe-bottom)) 14px;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .panel.hidden {
+      display: none;
+    }
+
+    /* Shortest route status banner */
+    .mode-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: var(--green-bg);
+      color: var(--green-text);
+      border: 1px solid #bbf7d0;
+      border-radius: 11px;
+      padding: 8px 11px;
+      margin-bottom: 10px;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+
+    .mode-bar.manual {
+      background: #fef3c7;
+      color: #92400e;
+      border-color: #fde68a;
+    }
+
+    /* Action bar */
+    .actions-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 10px;
+    }
+
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      padding: 7px 11px;
+      border-radius: 10px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      transition: transform 0.1s ease, background 0.15s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .btn-accent {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .btn-maps {
+      background: #1a73e8;
+      color: #fff;
+      border-color: #1a73e8;
+      width: 100%;
+      padding: 11px;
+      font-size: 0.9rem;
+      border-radius: 12px;
+    }
+
+    .btn-sm {
+      padding: 4px 8px;
+      font-size: 0.74rem;
+      border-radius: 8px;
+    }
+
+    /* Taberna cards */
+    .taberna-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .taberna-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 10px 11px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      transition: border-color 0.15s ease, opacity 0.15s ease;
+    }
+
+    .taberna-card.selected {
+      border-color: #d4a373;
+      box-shadow: 0 2px 6px rgba(140, 45, 25, 0.06);
+    }
+
+    .taberna-card.unselected {
+      opacity: 0.62;
+    }
+
+    .check-wrap {
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .check-wrap input {
+      width: 19px;
+      height: 19px;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    .order-badge {
+      width: 25px;
+      height: 25px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .order-badge.inactive {
+      background: #d1d5db;
+      color: #6b7280;
+    }
+
+    .taberna-info {
+      flex: 1;
+      min-width: 0;
+      cursor: pointer;
+    }
+
+    .taberna-name {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--text);
+      line-height: 1.25;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+    }
+
+    .start-tag {
+      font-size: 0.68rem;
+      background: #fee2e2;
+      color: var(--primary);
+      padding: 1px 6px;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+
+    .taberna-addr {
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-top: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .card-controls {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+
+    .icon-btn {
+      width: 27px;
+      height: 27px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.78rem;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+    }
+
+    .icon-btn.pinned {
+      background: #fee2e2;
+      border-color: #fca5a5;
+      color: var(--primary);
+    }
+
+    .icon-btn:disabled {
+      opacity: 0.35;
+      cursor: default;
+    }
+
+    .inline-leg {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 1px 0 1px 44px;
+      font-size: 0.73rem;
+      color: #92400e;
+      font-weight: 600;
+    }
+
+    /* Itinerary view */
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .stat-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 9px 6px;
+      text-align: center;
+    }
+
+    .stat-val {
+      font-size: 1.02rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    .stat-lbl {
+      font-size: 0.7rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .stay-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 9px 12px;
+      margin-bottom: 10px;
+    }
+
+    .stay-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+
+    .stay-card input[type="range"] {
+      width: 100%;
+      accent-color: var(--primary);
+    }
+
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      margin: 12px 0 14px 0;
+    }
+
+    .stop-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 9px 11px;
+    }
+
+    .leg-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 5px 0 5px 21px;
+      position: relative;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .leg-row::before {
+      content: "";
+      position: absolute;
+      left: 22px;
+      top: 0;
+      bottom: 0;
+      border-left: 2px dashed #d4a373;
+    }
+
+    .leg-pill {
+      margin-left: 14px;
+      background: #fef3c7;
+      color: #92400e;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.75rem;
+    }
+
+    .route-note {
+      font-size: 0.73rem;
+      color: var(--muted);
+      text-align: center;
+      margin-top: 6px;
+    }
+
+    /* Add banner & map floating controls */
+    .add-banner {
+      position: absolute;
+      top: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--primary);
+      color: #fff;
+      padding: 8px 13px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.25);
+      z-index: 800;
+      display: none;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+    }
+
+    .add-banner.show {
+      display: flex;
+    }
+
+    .add-banner button {
+      border: none;
+      background: rgba(255,255,255,0.22);
+      color: #fff;
+      border-radius: 999px;
+      padding: 3px 9px;
+      font-size: 0.74rem;
+      cursor: pointer;
+    }
+
+    .map-fab {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      z-index: 700;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .fab-btn {
+      background: #fff;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.16);
+      cursor: pointer;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.45);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 2000;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 18px;
+      width: 100%;
+      max-width: 380px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    }
+
+    .modal h3 {
+      margin: 0 0 12px 0;
+      font-size: 1.05rem;
+      color: var(--primary);
+    }
+
+    .field {
+      margin-bottom: 10px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+      color: var(--muted);
+    }
+
+    .field input {
+      width: 100%;
+      padding: 9px 11px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 0.9rem;
+    }
+
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    /* Custom Leaflet markers */
+    .custom-pin {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #fff;
+      border: 3px solid #fff;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 13px;
+    }
+
+    .custom-pin.unselected {
+      background: #9ca3af;
+      width: 22px;
+      height: 22px;
+      font-size: 10px;
+      border-width: 2px;
+    }
+
+    /* Responsive: en móvil/pantalla estrecha el mapa se ve arriba y la lista abajo */
+    @media (max-width: 820px) {
+      .main-area {
+        flex-direction: column-reverse;
+      }
+      .map-container {
+        flex: none;
+        height: 40dvh;
+        min-height: 220px;
+        border-bottom: 2px solid var(--border);
+      }
+      .main-area.map-expanded .map-container {
+        height: 75dvh;
+      }
+      .sidebar {
+        width: 100%;
+        flex: 1;
+        border-right: none;
+      }
+      .header-summary .pill:last-child {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <header>
+      <div class="brand">
+        <div class="brand-badge">🍺</div>
+        <div>
+          <h1>Tabernas Chamberí II</h1>
+          <p id="header-sub">Ruta a pie más corta</p>
+        </div>
+      </div>
+      <div class="header-summary">
+        <span class="pill" id="pill-walk">0 min</span>
+        <span class="pill" id="pill-count">9 bares</span>
+      </div>
+    </header>
+
+    <div class="main-area" id="main-area">
+      <aside class="sidebar">
+        <div class="sidebar-tabs">
+          <button class="tab-btn active" data-tab="list" onclick="setTab('list')">📋 Tabernas</button>
+          <button class="tab-btn" data-tab="route" onclick="setTab('route')">🚶 Itinerario y tiempos</button>
+        </div>
+
+        <!-- Panel 1: Lista de Tabernas -->
+        <section class="panel" id="panel-list">
+          <div class="mode-bar" id="mode-bar">
+            <span id="mode-text">✨ Ruta andando más corta activada</span>
+            <button class="btn btn-sm" id="mode-action-btn" style="display:none;" onclick="enableAutoShortest()">Recalcular más corta</button>
+          </div>
+
+          <div class="actions-row">
+            <button class="btn" onclick="selectAll(true)">Todas</button>
+            <button class="btn" onclick="selectAll(false)">Ninguna</button>
+            <button class="btn btn-accent" onclick="startAddOnMap()">+ Añadir taberna</button>
+          </div>
+
+          <div class="taberna-list" id="taberna-list"></div>
+
+          <div style="margin-top: 14px; display: flex; justify-content: space-between; align-items: center;">
+            <span style="font-size: 0.73rem; color: var(--muted);">Pulsa 🚩 en un bar para fijarlo como inicio</span>
+            <button class="btn btn-sm" onclick="resetDefaults()">Restaurar</button>
+          </div>
+        </section>
+
+        <!-- Panel 2: Itinerario y Tiempos -->
+        <section class="panel hidden" id="panel-route">
+          <div class="summary-grid">
+            <div class="stat-box">
+              <div class="stat-val" id="stat-walk">0 min</div>
+              <div class="stat-lbl">Caminando</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-val" id="stat-dist">0 m</div>
+              <div class="stat-lbl">Distancia</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-val" id="stat-total">0 h</div>
+              <div class="stat-lbl">Plan total</div>
+            </div>
+          </div>
+
+          <div class="stay-card">
+            <div class="stay-header">
+              <span>Tiempo estimado por taberna</span>
+              <span id="stay-label" style="color: var(--primary);">30 min</span>
+            </div>
+            <input type="range" id="stay-range" min="0" max="90" step="5" value="30" oninput="updateStay(this.value)" />
+          </div>
+
+          <button class="btn btn-maps" onclick="openGoogleMaps()">
+            🗺️ Abrir ruta a pie en Google Maps
+          </button>
+
+          <div class="timeline" id="timeline"></div>
+          <div class="route-note" id="route-note"></div>
+        </section>
+      </aside>
+
+      <!-- Mapa -->
+      <main class="map-container">
+        <div class="add-banner" id="add-banner">
+          <span>Pulsa en el mapa para situar la nueva taberna</span>
+          <button onclick="cancelAddOnMap()">Cancelar</button>
+        </div>
+        <div class="map-status" id="map-status">
+          <div style="font-size: 1.6rem;">🗺️</div>
+          <div id="map-status-msg" style="font-size: 0.9rem; font-weight: 600;">Cargando mapa de Chamberí...</div>
+          <button class="btn btn-primary" onclick="retryMapLoad()">Reintentar cargar mapa</button>
+        </div>
+        <div id="map"></div>
+        <div class="map-fab">
+          <button class="fab-btn" onclick="fitRouteBounds()">🎯 Centrar ruta</button>
+          <button class="fab-btn" id="btn-expand-map" onclick="toggleMapSize()" style="display:none;">↕️ Ampliar mapa</button>
+          <button class="fab-btn" onclick="startAddOnMap()">➕ Nueva taberna</button>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Modal para añadir taberna -->
+  <div class="modal-backdrop" id="add-modal">
+    <div class="modal">
+      <h3>Añadir nueva taberna</h3>
+      <div class="field">
+        <label for="new-name">Nombre de la taberna</label>
+        <input id="new-name" type="text" placeholder="Ej. Bodega La Ardosa..." />
+      </div>
+      <div class="field">
+        <label for="new-addr">Calle o referencia (opcional)</label>
+        <input id="new-addr" type="text" placeholder="Ej. Calle de Ponzano, 12" />
+      </div>
+      <div class="modal-actions">
+        <button class="btn" onclick="closeModal()">Cancelar</button>
+        <button class="btn btn-primary" onclick="saveNewTaberna()">Guardar</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const STORAGE_KEY = "tabernas_chamberi_ii_v3";
+
+    const DEFAULT_TABERNAS = [
+      { id: "el-doble", name: "Cervecería El Doble", addr: "C. de Ponzano, 58", lat: 40.4422, lng: -3.6990, selected: true },
+      { id: "alipio-ramos", name: "Taberna Alipio Ramos", addr: "C. de Ponzano, 30", lat: 40.4392, lng: -3.6991, selected: true },
+      { id: "fide", name: "Marisquería Fide", addr: "C. de Ponzano, 8", lat: 40.4368, lng: -3.6991, selected: true },
+      { id: "ardosa", name: "Bodega de la Ardosa", addr: "C. de Santa Engracia, 70", lat: 40.4355, lng: -3.6992, selected: true },
+      { id: "rio-narcea", name: "Bar Río del Narcea", addr: "C. de Santísima Trinidad, 14", lat: 40.4358, lng: -3.7024, selected: true },
+      { id: "ferreras", name: "Cervecería Ferreras", addr: "C. de Bravo Murillo, 46", lat: 40.4352, lng: -3.7043, selected: true },
+      { id: "la-violeta", name: "La Violeta", addr: "C. de Vallehermoso, 62", lat: 40.4362, lng: -3.7079, selected: true },
+      { id: "la-mina", name: "Taberna La Mina", addr: "C. del Gral. Álvarez de Castro, 8", lat: 40.4337, lng: -3.7017, selected: true },
+      { id: "acuerdo", name: "Taberna Acuerdo Fuencarral", addr: "C. de Fuencarral, 134", lat: 40.4301, lng: -3.7038, selected: true }
+    ];
+
+    let tabernas = [];
+    let stayMinutes = 30;
+    let autoShortest = true;
+    let pinnedStartId = null;
+    let map = null, routeLayer = null, markersLayer = null;
+    let addingMode = false;
+    let pendingLatLng = null;
+    let currentRouteStats = { legs: [], totalDist: 0, totalWalkMin: 0, source: "estimado" };
+    let routeJobId = 0;
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem("tabernas_chamberi_ii_v2") || localStorage.getItem("tabernas_chamberi_ii_v1");
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed.tabernas) && parsed.tabernas.length > 0) {
+            tabernas = parsed.tabernas;
+            stayMinutes = typeof parsed.stayMinutes === "number" ? parsed.stayMinutes : 30;
+            autoShortest = typeof parsed.autoShortest === "boolean" ? parsed.autoShortest : true;
+            pinnedStartId = parsed.pinnedStartId || null;
+            document.getElementById("stay-range").value = stayMinutes;
+            document.getElementById("stay-label").textContent = stayMinutes + " min";
+            return;
+          }
+        }
+      } catch (e) {}
+      tabernas = DEFAULT_TABERNAS.map(t => ({ ...t }));
+      autoShortest = true;
+      pinnedStartId = null;
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          tabernas,
+          stayMinutes,
+          autoShortest,
+          pinnedStartId
+        }));
+      } catch (e) {}
+    }
+
+    // Carga resiliente de la librería de mapas (3 servidores de respaldo)
+    function loadLeafletScript(urls, idx = 0) {
+      return new Promise((resolve, reject) => {
+        if (window.L) return resolve();
+        if (idx >= urls.length) return reject(new Error("No se pudo cargar la librería de mapas."));
+        const s = document.createElement("script");
+        s.src = urls[idx];
+        s.async = true;
+        s.onload = () => window.L ? resolve() : loadLeafletScript(urls, idx + 1).then(resolve, reject);
+        s.onerror = () => loadLeafletScript(urls, idx + 1).then(resolve, reject);
+        document.head.appendChild(s);
+      });
+    }
+
+    async function setupMapEngine() {
+      const statusEl = document.getElementById("map-status");
+      const msgEl = document.getElementById("map-status-msg");
+      try {
+        await loadLeafletScript([
+          "https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js",
+          "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js",
+          "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        ]);
+        statusEl.classList.remove("show");
+        initMap();
+        await refreshAll();
+        setTimeout(fitRouteBounds, 200);
+      } catch (err) {
+        msgEl.textContent = "No se pudo conectar con el servidor de mapas. Revisa tu conexión a internet o desactiva el bloqueador de contenido.";
+        statusEl.classList.add("show");
+      }
+    }
+
+    function retryMapLoad() {
+      document.getElementById("map-status-msg").textContent = "Reintentando cargar el mapa...";
+      setupMapEngine();
+    }
+
+    function initMap() {
+      if (map) return;
+      map = L.map("map", { zoomControl: true }).setView([40.4365, -3.7020], 15);
+
+      const osmLayer = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        attribution: "&copy; OpenStreetMap contributors",
+        maxZoom: 19
+      });
+
+      const cartoLayer = L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
+        attribution: "&copy; OpenStreetMap &copy; CARTO",
+        maxZoom: 19
+      });
+
+      let tileErrors = 0;
+      osmLayer.on("tileerror", () => {
+        tileErrors++;
+        if (tileErrors === 3 && !map.hasLayer(cartoLayer)) {
+          cartoLayer.addTo(map);
+        }
+      });
+
+      osmLayer.addTo(map);
+
+      routeLayer = L.layerGroup().addTo(map);
+      markersLayer = L.layerGroup().addTo(map);
+
+      map.on("click", (e) => {
+        if (!addingMode) return;
+        pendingLatLng = e.latlng;
+        cancelAddOnMap();
+        document.getElementById("new-name").value = "";
+        document.getElementById("new-addr").value = "";
+        document.getElementById("add-modal").classList.add("open");
+        setTimeout(() => document.getElementById("new-name").focus(), 100);
+      });
+
+      if (window.ResizeObserver) {
+        const ro = new ResizeObserver(() => {
+          if (map) map.invalidateSize();
+        });
+        ro.observe(document.getElementById("map"));
+      }
+      setTimeout(() => map.invalidateSize(), 150);
+      setTimeout(() => map.invalidateSize(), 600);
+    }
+
+    function haversineMeters(a, b) {
+      const R = 6371000;
+      const toRad = d => d * Math.PI / 180;
+      const dLat = toRad(b.lat - a.lat);
+      const dLng = toRad(b.lng - a.lng);
+      const s = Math.sin(dLat / 2) ** 2 +
+                Math.cos(toRad(a.lat)) * Math.cos(toRad(b.lat)) * Math.sin(dLng / 2) ** 2;
+      return 2 * R * Math.atan2(Math.sqrt(s), Math.sqrt(1 - s));
+    }
+
+    function formatDist(m) {
+      if (m < 1000) return Math.round(m) + " m";
+      return (m / 1000).toFixed(2).replace(".", ",") + " km";
+    }
+
+    function formatDuration(min) {
+      const m = Math.round(min);
+      if (m < 60) return m + " min";
+      const h = Math.floor(m / 60);
+      const rem = m % 60;
+      return rem === 0 ? h + " h" : h + " h " + rem + " min";
+    }
+
+    function getSelected() {
+      return tabernas.filter(t => t.selected);
+    }
+
+    // Matriz de distancias estimadas (respaldo offline)
+    function buildEstimatedMatrix(nodes) {
+      const n = nodes.length;
+      const mat = Array.from({ length: n }, () => Array(n).fill(0));
+      for (let i = 0; i < n; i++) {
+        for (let j = 0; j < n; j++) {
+          if (i !== j) mat[i][j] = haversineMeters(nodes[i], nodes[j]) * 1.25;
+        }
+      }
+      return mat;
+    }
+
+    // Matriz real de distancias andando por las calles (perfil peatonal FOSSGIS)
+    async function fetchWalkingMatrix(nodes) {
+      const n = nodes.length;
+      if (n < 2) return [[0]];
+      const coordsStr = nodes.map(t => `${t.lng.toFixed(6)},${t.lat.toFixed(6)}`).join(";");
+      const urls = [
+        `https://routing.openstreetmap.de/routed-foot/table/v1/foot/${coordsStr}?annotations=distance`,
+        `https://router.project-osrm.org/table/v1/foot/${coordsStr}?annotations=distance`
+      ];
+
+      for (const url of urls) {
+        try {
+          const controller = new AbortController();
+          const timer = setTimeout(() => controller.abort(), 4500);
+          const res = await fetch(url, { signal: controller.signal });
+          clearTimeout(timer);
+          if (!res.ok) continue;
+          const data = await res.json();
+          if (data.code === "Ok" && Array.isArray(data.distances) && data.distances.length === n) {
+            const valid = data.distances.every(row => Array.isArray(row) && row.every(v => typeof v === "number" && isFinite(v)));
+            if (valid) return data.distances;
+          }
+        } catch (e) {}
+      }
+      return null;
+    }
+
+    // Algoritmo exacto de ruta más corta (Held-Karp para <= 15 paradas; Nearest-Neighbor + 2-opt si > 15)
+    function solveShortestOrder(nodes, distMatrix, fixedStartIndex) {
+      const n = nodes.length;
+      if (n <= 1) return nodes.slice();
+      if (n === 2) {
+        if (fixedStartIndex === 1) return [nodes[1], nodes[0]];
+        return [nodes[0], nodes[1]];
+      }
+
+      if (n <= 15) {
+        const size = 1 << n;
+        const INF = 1e15;
+        const dp = Array.from({ length: size }, () => new Float64Array(n).fill(INF));
+        const parent = Array.from({ length: size }, () => new Int16Array(n).fill(-1));
+
+        if (fixedStartIndex >= 0 && fixedStartIndex < n) {
+          dp[1 << fixedStartIndex][fixedStartIndex] = 0;
+        } else {
+          for (let i = 0; i < n; i++) {
+            dp[1 << i][i] = 0;
+          }
+        }
+
+        for (let mask = 1; mask < size; mask++) {
+          for (let last = 0; last < n; last++) {
+            const curCost = dp[mask][last];
+            if (curCost >= INF) continue;
+            for (let nxt = 0; nxt < n; nxt++) {
+              if (mask & (1 << nxt)) continue;
+              const nextMask = mask | (1 << nxt);
+              const cand = curCost + distMatrix[last][nxt];
+              if (cand < dp[nextMask][nxt]) {
+                dp[nextMask][nxt] = cand;
+                parent[nextMask][nxt] = last;
+              }
+            }
+          }
+        }
+
+        const fullMask = size - 1;
+        let bestLast = 0;
+        let bestTotal = INF;
+        for (let i = 0; i < n; i++) {
+          if (dp[fullMask][i] < bestTotal) {
+            bestTotal = dp[fullMask][i];
+            bestLast = i;
+          }
+        }
+
+        const orderIdx = [];
+        let curMask = fullMask;
+        let curNode = bestLast;
+        while (curNode !== -1) {
+          orderIdx.push(curNode);
+          const prev = parent[curMask][curNode];
+          curMask ^= (1 << curNode);
+          curNode = prev;
+        }
+        orderIdx.reverse();
+        return orderIdx.map(i => nodes[i]);
+      }
+
+      // Heurística para > 15 paradas
+      const starts = (fixedStartIndex >= 0 && fixedStartIndex < n) ? [fixedStartIndex] : Array.from({ length: n }, (_, i) => i);
+      let bestRoute = null;
+      let bestCost = Infinity;
+
+      for (const s of starts) {
+        const visited = new Set([s]);
+        const route = [s];
+        while (route.length < n) {
+          const last = route[route.length - 1];
+          let bestNext = -1;
+          let bestD = Infinity;
+          for (let j = 0; j < n; j++) {
+            if (!visited.has(j) && distMatrix[last][j] < bestD) {
+              bestD = distMatrix[last][j];
+              bestNext = j;
+            }
+          }
+          visited.add(bestNext);
+          route.push(bestNext);
+        }
+
+        let improved = true;
+        while (improved) {
+          improved = false;
+          for (let i = 1; i < route.length - 1; i++) {
+            for (let j = i + 1; j < route.length; j++) {
+              const before = distMatrix[route[i - 1]][route[i]] +
+                             (j + 1 < route.length ? distMatrix[route[j]][route[j + 1]] : 0);
+              const after = distMatrix[route[i - 1]][route[j]] +
+                            (j + 1 < route.length ? distMatrix[route[i]][route[j + 1]] : 0);
+              if (after + 0.5 < before) {
+                const rev = route.slice(i, j + 1).reverse();
+                route.splice(i, j - i + 1, ...rev);
+                improved = true;
+              }
+            }
+          }
+        }
+
+        let cost = 0;
+        for (let i = 0; i < route.length - 1; i++) cost += distMatrix[route[i]][route[i + 1]];
+        if (cost < bestCost) {
+          bestCost = cost;
+          bestRoute = route;
+        }
+      }
+
+      return bestRoute.map(i => nodes[i]);
+    }
+
+    function applyShortestOrderWithMatrix(matrix) {
+      const selected = getSelected();
+      if (selected.length < 2) return;
+      const fixedIdx = pinnedStartId ? selected.findIndex(t => t.id === pinnedStartId) : -1;
+      const ordered = solveShortestOrder(selected, matrix, fixedIdx);
+      const unselected = tabernas.filter(t => !t.selected);
+      tabernas = [...ordered, ...unselected];
+    }
+
+    function updateModeBanner() {
+      const bar = document.getElementById("mode-bar");
+      const text = document.getElementById("mode-text");
+      const btn = document.getElementById("mode-action-btn");
+      const pinned = pinnedStartId ? tabernas.find(t => t.id === pinnedStartId && t.selected) : null;
+
+      if (autoShortest) {
+        bar.classList.remove("manual");
+        if (pinned) {
+          text.textContent = `✨ Más corta desde: ${pinned.name}`;
+          btn.textContent = "Inicio libre";
+          btn.style.display = "inline-flex";
+          btn.onclick = clearPinnedStart;
+        } else {
+          text.textContent = "✨ Ruta andando más corta activada";
+          btn.style.display = "none";
+        }
+      } else {
+        bar.classList.add("manual");
+        text.textContent = "✋ Orden manual personalizado";
+        btn.textContent = "✨ Usar más corta";
+        btn.style.display = "inline-flex";
+        btn.onclick = enableAutoShortest;
+      }
+    }
+
+    function renderList() {
+      updateModeBanner();
+      const listEl = document.getElementById("taberna-list");
+      listEl.innerHTML = "";
+      let selectedOrder = 0;
+
+      tabernas.forEach((t, idx) => {
+        if (t.selected) selectedOrder++;
+        const isPinned = t.selected && pinnedStartId === t.id;
+        const card = document.createElement("div");
+        card.className = "taberna-card " + (t.selected ? "selected" : "unselected");
+
+        card.innerHTML = `
+          <label class="check-wrap">
+            <input type="checkbox" ${t.selected ? "checked" : ""} onchange="toggleTaberna(${idx})" />
+          </label>
+          <div class="order-badge ${t.selected ? "" : "inactive"}">${t.selected ? selectedOrder : "•"}</div>
+          <div class="taberna-info" onclick="focusTaberna(${idx})">
+            <div class="taberna-name">
+              <span>${escapeHtml(t.name)}</span>
+              ${isPinned ? `<span class="start-tag">Inicio</span>` : ""}
+            </div>
+            <div class="taberna-addr">${escapeHtml(t.addr || "Chamberí, Madrid")}</div>
+          </div>
+          <div class="card-controls">
+            ${t.selected ? `<button class="icon-btn ${isPinned ? "pinned" : ""}" title="Fijar como punto de inicio" onclick="togglePinStart('${t.id}')">🚩</button>` : ""}
+            <button class="icon-btn" title="Subir" ${idx === 0 ? "disabled" : ""} onclick="moveTaberna(${idx}, -1)">↑</button>
+            <button class="icon-btn" title="Bajar" ${idx === tabernas.length - 1 ? "disabled" : ""} onclick="moveTaberna(${idx}, 1)">↓</button>
+            ${t.custom ? `<button class="icon-btn" title="Eliminar" onclick="deleteTaberna(${idx})">✕</button>` : ""}
+          </div>
+        `;
+        listEl.appendChild(card);
+
+        if (t.selected && currentRouteStats.legs[selectedOrder - 1]) {
+          const leg = currentRouteStats.legs[selectedOrder - 1];
+          const legHint = document.createElement("div");
+          legHint.className = "inline-leg";
+          legHint.textContent = `↓ 🚶 ${Math.round(leg.min)} min andando (${formatDist(leg.dist)})`;
+          listEl.appendChild(legHint);
+        }
+      });
+    }
+
+    function renderMarkers() {
+      if (!map || !markersLayer) return;
+      markersLayer.clearLayers();
+      let order = 0;
+      tabernas.forEach((t) => {
+        let label = "";
+        if (t.selected) {
+          order++;
+          label = String(order);
+        }
+        const icon = L.divIcon({
+          className: "",
+          html: `<div class="custom-pin ${t.selected ? "" : "unselected"}">${label}</div>`,
+          iconSize: t.selected ? [30, 30] : [22, 22],
+          iconAnchor: t.selected ? [15, 15] : [11, 11]
+        });
+        const marker = L.marker([t.lat, t.lng], { icon }).addTo(markersLayer);
+        marker.bindPopup(`
+          <strong>${escapeHtml(t.name)}</strong><br/>
+          <span style="color:#6b7280;font-size:12px;">${escapeHtml(t.addr || "Chamberí")}</span><br/>
+          <span style="font-size:12px;color:#8c2d19;font-weight:600;">${t.selected ? "Parada #" + order : "No incluida en la ruta"}</span>
+        `);
+      });
+    }
+
+    async function fetchPedestrianRoute(selected) {
+      const coordsStr = selected.map(t => `${t.lng.toFixed(6)},${t.lat.toFixed(6)}`).join(";");
+      const urls = [
+        `https://routing.openstreetmap.de/routed-foot/route/v1/foot/${coordsStr}?overview=full&geometries=geojson`,
+        `https://router.project-osrm.org/route/v1/foot/${coordsStr}?overview=full&geometries=geojson`
+      ];
+
+      for (const url of urls) {
+        try {
+          const controller = new AbortController();
+          const timer = setTimeout(() => controller.abort(), 5000);
+          const res = await fetch(url, { signal: controller.signal });
+          clearTimeout(timer);
+          if (!res.ok) continue;
+          const data = await res.json();
+          if (data.code === "Ok" && data.routes && data.routes[0]) {
+            return data.routes[0];
+          }
+        } catch (e) {}
+      }
+      return null;
+    }
+
+    async function computeAndDrawRoute(jobId) {
+      if (routeLayer) routeLayer.clearLayers();
+      const selected = getSelected();
+
+      document.getElementById("pill-count").textContent = selected.length + (selected.length === 1 ? " bar" : " bares");
+
+      if (selected.length < 2) {
+        currentRouteStats = { legs: [], totalDist: 0, totalWalkMin: 0, source: "none" };
+        renderList();
+        renderItinerary();
+        return;
+      }
+
+      // Cálculo inmediato de respaldo mientras responde el servidor peatonal
+      const fallbackLegs = [];
+      let fbDist = 0;
+      for (let i = 0; i < selected.length - 1; i++) {
+        const d = haversineMeters(selected[i], selected[i + 1]) * 1.25;
+        const m = Math.max(1, d / 75);
+        fallbackLegs.push({ dist: d, min: m });
+        fbDist += d;
+      }
+
+      if (map && routeLayer) {
+        const straightCoords = selected.map(t => [t.lat, t.lng]);
+        L.polyline(straightCoords, { color: "#8c2d19", weight: 4, opacity: 0.55, dashArray: "6, 8" }).addTo(routeLayer);
+      }
+
+      currentRouteStats = {
+        legs: fallbackLegs,
+        totalDist: fbDist,
+        totalWalkMin: fallbackLegs.reduce((a, b) => a + b.min, 0),
+        source: "estimado"
+      };
+      renderList();
+      renderItinerary();
+
+      const r = await fetchPedestrianRoute(selected);
+      if (jobId !== routeJobId) return;
+
+      if (r) {
+        if (map && routeLayer) {
+          const latlngs = r.geometry.coordinates.map(c => [c[1], c[0]]);
+          routeLayer.clearLayers();
+          L.polyline(latlngs, { color: "#8c2d19", weight: 5, opacity: 0.88, lineJoin: "round" }).addTo(routeLayer);
+        }
+
+        const legs = r.legs.map(leg => ({
+          dist: leg.distance,
+          min: Math.max(1, leg.distance / 75) // 4,5 km/h ritmo realista andando
+        }));
+
+        currentRouteStats = {
+          legs,
+          totalDist: r.distance,
+          totalWalkMin: legs.reduce((a, b) => a + b.min, 0),
+          source: "calles"
+        };
+        renderList();
+        renderItinerary();
+      }
+    }
+
+    function renderItinerary() {
+      const selected = getSelected();
+      const walkMin = Math.round(currentRouteStats.totalWalkMin);
+      const totalPlanMin = walkMin + selected.length * stayMinutes;
+
+      document.getElementById("pill-walk").textContent = formatDuration(walkMin) + " a pie";
+      document.getElementById("stat-walk").textContent = formatDuration(walkMin);
+      document.getElementById("stat-dist").textContent = formatDist(currentRouteStats.totalDist);
+      document.getElementById("stat-total").textContent = formatDuration(totalPlanMin);
+
+      const timeline = document.getElementById("timeline");
+      const note = document.getElementById("route-note");
+      timeline.innerHTML = "";
+
+      if (selected.length === 0) {
+        timeline.innerHTML = `<p style="text-align:center;color:var(--muted);font-size:0.9rem;">Marca al menos una taberna en la pestaña <strong>Tabernas</strong> para armar tu ruta.</p>`;
+        note.textContent = "";
+        return;
+      }
+
+      selected.forEach((t, i) => {
+        const stop = document.createElement("div");
+        stop.className = "stop-row";
+        stop.innerHTML = `
+          <div class="order-badge">${i + 1}</div>
+          <div style="flex:1;min-width:0;">
+            <div class="taberna-name">${escapeHtml(t.name)}</div>
+            <div class="taberna-addr">${escapeHtml(t.addr || "Chamberí, Madrid")}</div>
+          </div>
+        `;
+        timeline.appendChild(stop);
+
+        if (i < selected.length - 1 && currentRouteStats.legs[i]) {
+          const leg = currentRouteStats.legs[i];
+          const legEl = document.createElement("div");
+          legEl.className = "leg-row";
+          legEl.innerHTML = `<span class="leg-pill">🚶 ${Math.round(leg.min)} min · ${formatDist(leg.dist)}</span>`;
+          timeline.appendChild(legEl);
+        }
+      });
+
+      note.textContent = currentRouteStats.source === "calles"
+        ? "Ruta más corta calculada por calles peatonales (ritmo 4,5 km/h)."
+        : selected.length > 1
+          ? "Ruta más corta estimada a pie (ritmo 4,5 km/h)."
+          : "";
+    }
+
+    async function refreshAll() {
+      const jobId = ++routeJobId;
+
+      if (pinnedStartId && !tabernas.some(t => t.id === pinnedStartId && t.selected)) {
+        pinnedStartId = null;
+      }
+
+      if (autoShortest && getSelected().length >= 2) {
+        const selected = getSelected();
+        // 1. Orden inicial rápido con distancia estimada para respuesta instantánea
+        applyShortestOrderWithMatrix(buildEstimatedMatrix(selected));
+        saveState();
+        renderList();
+        renderMarkers();
+
+        // 2. Refinamiento con matriz real de calles peatonales
+        const realMatrix = await fetchWalkingMatrix(getSelected());
+        if (jobId !== routeJobId) return;
+        if (realMatrix && autoShortest && getSelected().length >= 2) {
+          applyShortestOrderWithMatrix(realMatrix);
+        }
+      }
+
+      saveState();
+      renderList();
+      renderMarkers();
+      await computeAndDrawRoute(jobId);
+    }
+
+    function toggleTaberna(idx) {
+      tabernas[idx].selected = !tabernas[idx].selected;
+      refreshAll();
+    }
+
+    function togglePinStart(id) {
+      autoShortest = true;
+      pinnedStartId = (pinnedStartId === id) ? null : id;
+      refreshAll();
+    }
+
+    function clearPinnedStart() {
+      pinnedStartId = null;
+      autoShortest = true;
+      refreshAll();
+    }
+
+    function enableAutoShortest() {
+      autoShortest = true;
+      refreshAll();
+      fitRouteBounds();
+    }
+
+    function moveTaberna(idx, dir) {
+      const target = idx + dir;
+      if (target < 0 || target >= tabernas.length) return;
+      autoShortest = false; // El usuario eligió ajustar el orden manualmente
+      const tmp = tabernas[idx];
+      tabernas[idx] = tabernas[target];
+      tabernas[target] = tmp;
+      refreshAll();
+    }
+
+    function deleteTaberna(idx) {
+      tabernas.splice(idx, 1);
+      refreshAll();
+    }
+
+    function selectAll(val) {
+      tabernas.forEach(t => t.selected = val);
+      refreshAll();
+    }
+
+    function updateStay(val) {
+      stayMinutes = Number(val);
+      document.getElementById("stay-label").textContent = stayMinutes + " min";
+      saveState();
+      renderItinerary();
+    }
+
+    function openGoogleMaps() {
+      const selected = getSelected();
+      if (selected.length === 0) {
+        alert("Selecciona al menos una taberna primero.");
+        return;
+      }
+      if (selected.length === 1) {
+        const t = selected[0];
+        window.open(`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(t.name + " Madrid")}`, "_blank");
+        return;
+      }
+      const origin = `${selected[0].lat},${selected[0].lng}`;
+      const dest = `${selected[selected.length - 1].lat},${selected[selected.length - 1].lng}`;
+      const waypoints = selected.slice(1, -1).map(t => `${t.lat},${t.lng}`).join("|");
+      let url = `https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=${encodeURIComponent(origin)}&destination=${encodeURIComponent(dest)}`;
+      if (waypoints) url += `&waypoints=${encodeURIComponent(waypoints)}`;
+      window.open(url, "_blank");
+    }
+
+    function focusTaberna(idx) {
+      if (!map) return;
+      const t = tabernas[idx];
+      map.setView([t.lat, t.lng], 17, { animate: true });
+    }
+
+    function fitRouteBounds() {
+      if (!map) return;
+      const pts = (getSelected().length > 0 ? getSelected() : tabernas).map(t => [t.lat, t.lng]);
+      if (pts.length === 0) return;
+      map.fitBounds(L.latLngBounds(pts), { padding: [35, 35], maxZoom: 16 });
+    }
+
+    function setTab(tab) {
+      document.querySelectorAll(".tab-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.tab === tab);
+      });
+      document.getElementById("panel-list").classList.toggle("hidden", tab !== "list");
+      document.getElementById("panel-route").classList.toggle("hidden", tab !== "route");
+    }
+
+    function toggleMapSize() {
+      const main = document.getElementById("main-area");
+      main.classList.toggle("map-expanded");
+      setTimeout(() => {
+        if (map) {
+          map.invalidateSize();
+          fitRouteBounds();
+        }
+      }, 150);
+    }
+
+    function updateResponsiveControls() {
+      const btn = document.getElementById("btn-expand-map");
+      if (btn) btn.style.display = window.innerWidth <= 820 ? "block" : "none";
+    }
+
+    function startAddOnMap() {
+      if (!map) {
+        alert("Espera a que cargue el mapa para situar una nueva taberna.");
+        return;
+      }
+      addingMode = true;
+      document.getElementById("add-banner").classList.add("show");
+      map.getContainer().style.cursor = "crosshair";
+    }
+
+    function cancelAddOnMap() {
+      addingMode = false;
+      document.getElementById("add-banner").classList.remove("show");
+      if (map) map.getContainer().style.cursor = "";
+    }
+
+    function closeModal() {
+      document.getElementById("add-modal").classList.remove("open");
+      pendingLatLng = null;
+    }
+
+    function saveNewTaberna() {
+      const name = document.getElementById("new-name").value.trim();
+      const addr = document.getElementById("new-addr").value.trim();
+      if (!name || !pendingLatLng) {
+        alert("Escribe el nombre de la taberna.");
+        return;
+      }
+      tabernas.push({
+        id: "custom-" + Date.now(),
+        name,
+        addr: addr || "Chamberí, Madrid",
+        lat: pendingLatLng.lat,
+        lng: pendingLatLng.lng,
+        selected: true,
+        custom: true
+      });
+      closeModal();
+      refreshAll();
+    }
+
+    function resetDefaults() {
+      if (!confirm("¿Restaurar las 9 tabernas originales de Tabernas Chamberí II?")) return;
+      tabernas = DEFAULT_TABERNAS.map(t => ({ ...t }));
+      stayMinutes = 30;
+      autoShortest = true;
+      pinnedStartId = null;
+      document.getElementById("stay-range").value = 30;
+      document.getElementById("stay-label").textContent = "30 min";
+      refreshAll();
+      fitRouteBounds();
+    }
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, s => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[s]));
+    }
+
+    // Inicialización
+    window.addEventListener("resize", updateResponsiveControls);
+    updateResponsiveControls();
+    loadState();
+    renderList();
+    renderItinerary();
+    setupMapEngine();
+  </script>
+</body>
+</html>
